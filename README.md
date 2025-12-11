@@ -1,92 +1,80 @@
-<div style="text-align:center; font-family: Arial;">
+![Banner](https://as1.ftcdn.net/jpg/06/16/17/46/1000_F_616174647_7ESDBX5EhLqGJEn19vCFKkoC4IFelxWv.jpg)
 
-  <!-- ---------- Profile Banner Image ---------- -->
-  <img src="https://i.imgur.com/RC1wY8Z.png" 
-       alt="THE CODER" 
-       style="width: 70%; border-radius: 20px; margin-bottom: 25px;">
-  <!-- (You can replace this image link with any other image you like) -->
+# Hi, I'm Goutami Shirol 👋
 
-  <h1>Hi, I'm <strong>Goutami Shirol</strong> 👋</h1>
-  <p>
-    Engineering student at <strong>BIT Bangalore</strong> | Exploring 
-    <strong>AI/ML</strong>, <strong>Web Development</strong>, and 
-    <strong>Data Analytics</strong><br>
-    Passionate about building projects, learning new technologies, 
-    and growing one step every day ✨
-  </p>
+> Engineering student at **BIT Bangalore** | Exploring **AI/ML**, **Web Development**, and **Data Analytics**  
+> Passionate about building projects, learning new technologies, and growing one step every day ✨
 
-  <hr style="width: 70%; margin: 25px auto;">
+---
 
+## 🔭 About Me
+- 🎓 Engineering student at **Bangalore Institute of Technology (BIT)**  
+- 💡 Interested in: AI/ML, Data Analytics, Web Development  
+- 🌱 Currently learning: Machine Learning, Data Visualization, Modern Web Tools  
+- 💬 I enjoy turning ideas into working prototypes — from automation scripts to full web apps  
+- 📫 Reach me: **shirolgoutami@gmail.com** | [LinkedIn](https://www.linkedin.com/in/goutamishirol)
 
-  <!-- ---------- About Me ---------- -->
-  <h2>🔭 About Me</h2>
-  <ul style="list-style:none; padding:0;">
-    <li>🎓 Engineering student at <strong>BIT Bangalore</strong></li>
-    <li>💡 Interested in: AI/ML, Data Analytics, Web Development</li>
-    <li>🌱 Currently learning ML fundamentals, DataViz & Modern Web Tools</li>
-    <li>💬 Love building prototypes from ideas</li>
-    <li>📫 Contact: <strong>shirolgoutami@gmail.com</strong></li>
-  </ul>
+---
 
+## 🛠️ Skills & Tools
 
-  <hr style="width: 70%; margin: 25px auto;">
+### **Skills**
+- **Languages:** Python, C, Java, JavaScript  
+- **Web:** HTML, CSS  
+- **Libraries:** NumPy, Pandas  
+- **Analytics & Visualization:** Tableau
 
+### **Tools**
+- Git  
+- Tableau  
+- MS Excel  
+- VS Code  
 
-  <!-- ---------- Skills ---------- -->
-  <h2>🛠️ Skills & Tools</h2>
+---
 
-  <h3>Skills</h3>
+## 🧰 Tech Snapshot
 
-  <div style="margin: 10px 0;">
-    <!-- Python -->
-    <a href="https://www.python.org/doc/" target="_blank">
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-    </a>
+<p align="left">
 
-    <!-- Java -->
-    <a href="https://docs.oracle.com/javase/tutorial/" target="_blank">
-      <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white">
-    </a>
+<a href="https://www.python.org/" target="_blank">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</a>
 
-    <!-- C -->
-    <a href="https://en.cppreference.com/w/c" target="_blank">
-      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
-    </a>
+<a href="https://www.oracle.com/java/" target="_blank">
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" />
+</a>
 
-    <!-- JavaScript -->
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-    </a>
+<a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+</a>
 
-    <!-- HTML -->
-    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-    </a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</a>
 
-    <!-- CSS -->
-    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-    </a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+</a>
 
-    <!-- Tableau -->
-    <a href="https://help.tableau.com/current/pro/desktop/en-us/gettingstarted_intro.htm" target="_blank">
-      <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white">
-    </a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+</a>
 
-    <!-- VS Code -->
-    <a href="https://code.visualstudio.com/docs" target="_blank">
-      <img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white">
-    </a>
-  </div>
+<a href="https://www.tableau.com/" target="_blank">
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white" />
+</a>
 
+<a href="https://code.visualstudio.com/" target="_blank">
+  <img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+</a>
 
-  <hr style="width: 70%; margin: 25px auto;">
+</p>
 
+---
 
-  <!-- ---------- Fun ---------- -->
-  <h2>⚡ Fun</h2>
-  <p>☕ Coffee-powered coder<br>
-     🎧 Music while debugging<br>
-     ✨ Learning something new every day!</p>
+## ⚡ Fun Facts
+- ☕ Coffee-powered coder  
+- 🎧 Listens to music while debugging  
+- ✨ Learns something new every day  
 
-</div>
+---
