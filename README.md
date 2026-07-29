@@ -9,10 +9,10 @@
 
 ## 🔭 About Me
 - 🎓 Engineering student at **Bangalore Institute of Technology (BIT)**  
-- 💡 Interested in: AI/ML, Data Analytics, Web Development  
+- 💡 Interested in: Data Analytics, Web Development  
 - 🌱 Currently learning: Machine Learning, Data Visualization, Modern Web Tools  
 - 💬 I enjoy turning ideas into working prototypes — from automation scripts to full web apps  
-- 📫 Reach me: **shirolgoutami@gmail.com** | [LinkedIn](https://www.linkedin.com/in/goutamishirol)
+- 📫 Reach me: **shirolgoutami87@gmail.com** | [LinkedIn](https://www.linkedin.com/in/goutamishirol)
 
 ---
 
@@ -20,13 +20,13 @@
 
 ### **Skills**
 - **Languages:** Python, C, Java, JavaScript  
-- **Web:** HTML, CSS  
+- **Web:** HTML, CSS ,React.js ,Springboot
 - **Libraries:** NumPy, Pandas  
-- **Analytics & Visualization:** Tableau
+- **Analytics & Visualization:** PowerBI
 
 ### **Tools**
 - Git  
-- Tableau  
+- PowerBI
 - MS Excel  
 - VS Code  
 
